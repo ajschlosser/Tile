@@ -91,7 +91,3 @@ Here's what they contain:
 * ``js\engine\world`` - world generation
 * ``fonts`` - css for web page and gui
 * ``templates`` - gui templates
-
-## Demo
-
-To play with a working demo (although not necessarily the latest build), [click here](http://www.aaronschlosser.com/demo/Tile/dist).
